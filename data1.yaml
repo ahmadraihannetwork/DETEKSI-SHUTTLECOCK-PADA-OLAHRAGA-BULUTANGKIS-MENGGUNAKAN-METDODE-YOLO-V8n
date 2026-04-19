@@ -1,0 +1,6 @@
+path: final_dataset1  # root folder dataset
+train: images/train
+val: images/val
+
+names:
+  0: court

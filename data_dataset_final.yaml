@@ -1,0 +1,8 @@
+path: D:\TA_MEMET\project_root\dataset_final
+train: D:\TA_MEMET\project_root\dataset_final\train\images
+val: D:\TA_MEMET\project_root\dataset_final\val\images
+test: D:\TA_MEMET\project_root\dataset_final\test\images
+names:
+- shuttlecock
+- court
+- player
